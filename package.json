@@ -1,0 +1,10 @@
+{
+  "name": "agent-marketplace",
+  "version": "1.0.0",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "dev": "npm run server & npm run client"
+  }
+}
